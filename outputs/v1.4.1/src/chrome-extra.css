@@ -1,0 +1,39 @@
+#main-window[astra-tone=sage]{--a-bg:#06130f;--a-bar:#0b211a;--a-active:#203a30;--a-fg:#e1fff1}
+#main-window[astra-tone=dusk]{--a-bg:#0d0a15;--a-bar:#1a1229;--a-active:#312546;--a-fg:#eee6ff}
+#main-window{--a-radius:12px;--a-font:13px;--a-alpha:96%;--a-accent:#dde4ff}
+#main-window[astra-corner=sharp]{--a-radius:5px}
+#main-window[astra-corner=round]{--a-radius:21px}
+#main-window[astra-font=large]{--a-font:15px}
+#main-window[astra-font=small]{--a-font:12px}
+#main-window[astra-glass=low]{--a-alpha:84%}
+#main-window[astra-glass=solid]{--a-alpha:100%}
+#main-window[astra-hide-notes] #a-notes,#main-window[astra-hide-home] #a-home,#a-store[hidden]{display:none!important}
+#main-window #tabbrowser-tabs .tab-background,#main-window #urlbar-background{border-radius:var(--a-radius)!important}
+#main-window #urlbar-input,#main-window .tab-label,#astra-layer{font-size:var(--a-font)!important}
+#main-window #urlbar[focused] #urlbar-background{outline:1px solid color-mix(in srgb,var(--a-accent) 60%,transparent)!important}
+#main-window[astra-side=left] #astra-layer .a-card{left:14px;right:auto}
+#astra-layer .a-card{border-radius:calc(var(--a-radius) + 9px);background:color-mix(in srgb,var(--a-bar) var(--a-alpha),transparent);animation-duration:var(--a-time);transform-origin:top right}
+#main-window[astra-side=left] #astra-layer .a-card{transform-origin:top left}
+#astra-layer .a-body{animation:none}
+#astra-layer .a-body .a-row,#astra-layer .a-body .a-field{border-radius:var(--a-radius)}
+#astra-layer .a-row .a-icon,#astra-layer .a-row svg,#astra-layer .a-quick svg,#a-store{color:var(--a-accent)}
+#astra-layer .a-pills .chosen{background:var(--a-accent)}
+#astra-layer .a-row.on small{color:var(--a-accent);background:color-mix(in srgb,var(--a-accent) 12%,transparent)}
+#astra-layer .a-check{display:flex;align-items:center;gap:12px;padding:12px 6px}
+#astra-layer .a-check input{accent-color:var(--a-accent);width:18px;height:18px}
+#astra-layer .a-check input[type=color]{width:46px;height:32px;margin-left:auto;cursor:pointer}
+#astra-layer .a-swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:12px}
+#astra-layer .a-swatches button{color:white;border:1px solid #fff2;padding:14px 0;font-size:12px;transition:transform .2s}
+#astra-layer .a-swatches button.picked{border-color:var(--a-accent);box-shadow:inset 0 0 0 1px var(--a-accent)}
+#astra-layer .a-swatches button:hover{transform:translateY(-2px)}
+#astra-layer select option{background:#12151d}
+#astra-layer button:disabled{opacity:.55}
+#a-store{width:auto;padding:0 12px;font:600 12px Manrope,"Segoe UI";background:#ffffff14}
+#astra-layer.closing{pointer-events:none}
+#astra-layer.closing .a-card{animation:astra-away calc(var(--a-time)*.68) ease-out forwards}
+@keyframes astra-away{to{opacity:0;transform:translateY(-6px) scale(.97)}}
+@media (prefers-reduced-motion:no-preference){
+#main-window:not([astra-still]) #astra-layer .a-row{transition:background .16s,transform .24s var(--a-ease)}
+#main-window:not([astra-still]) #astra-layer .a-row:hover{transform:translateX(2px)}
+#main-window:not([astra-still]) #astra-layer .a-row:active{transform:scale(.978)}
+}

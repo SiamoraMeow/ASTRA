@@ -1,0 +1,40 @@
+@font-face{font-family:Manrope;src:url(chrome://browser/content/astra/Manrope.ttf);font-weight:200 800}
+@media (forced-colors:none) {
+:root{
+ color-scheme:dark!important;
+ --background-color-canvas:#080a0f!important;--background-color-box:#12151d!important;--background-color-box-info:#171b26!important;
+ --background-color-box-hover:#1b202b!important;--background-color-box-active:#222839!important;
+ --background-color-box-lighter:#171b25!important;--background-color-box-darker:#0e1118!important;
+ --color-accent-primary:#d0ddff!important;--color-accent-primary-hover:#f2f6ff!important;--color-accent-primary-active:#bfcdf2!important;
+ --color-accent-primary-selected:#2a3347!important;--color-accent-primary-selected-hover:#354057!important;
+ --color-accent-primary-foreground:#0c1120!important;--text-color:#f0f3fb!important;--text-color-deemphasized:#abb4ca!important;
+ --link-color:#cddcff!important;--link-color-hover:white!important;--link-color-active:#dce7ff!important;--link-color-visited:#decffa!important;
+ --border-color:#ffffff21!important;--border-color-deemphasized:#ffffff15!important;--focus-outline-color:#cddaff!important;
+ --button-background-color:#202632!important;--button-background-color-hover:#303849!important;--button-background-color-active:#364054!important;
+ --button-background-color-primary:#dce5fc!important;--button-text-color-primary:#0e1320!important;
+ --button-border-radius:11px!important;--border-radius-medium:12px!important;--border-radius-large:18px!important;
+ --card-background-color:#131720!important;--card-border-color:#ffffff14!important;
+ --font-family:Manrope,"Segoe UI",sans-serif!important;--in-content-page-background:#080a0f!important;
+ --in-content-page-color:#eff3ff!important;--in-content-box-background:#12151d!important;
+ font-family:Manrope,"Segoe UI",sans-serif!important;color:#eff2fc!important;background-color:#080a0f!important
+}
+body,#preferences-body{font-family:Manrope,"Segoe UI",sans-serif!important;background:radial-gradient(ellipse at 87% -12%,#1b2130,transparent 58%),#080a0f!important;color:#eff2fc!important}
+:root :is(h1,h2,h3){font-family:Manrope,"Segoe UI",sans-serif!important;letter-spacing:-.4px}
+:root :is(input,textarea,button,select,menulist,menuitem){font-family:Manrope,"Segoe UI",sans-serif!important}
+:root :is(input[type=search],input[type=text],button,menulist){border-radius:11px!important}
+:root moz-page-nav{margin-inline:0 28px!important;padding-inline:22px!important;background:#080a10b8;border-inline-end:1px solid #ffffff15;--page-nav-button-border-radius:11px!important}
+:root moz-page-nav-button{--button-border-radius:11px!important}
+:root :is(.card,addon-card section,setting-group,.info-box-container){border-radius:17px!important}
+:root :is(#category-more-from-mozilla,#category-about-firefox,.discopane-notice,discovery-pane,.addon-detail-recommended,addons-promo,recommended-extensions-section,recommended-themes-section){display:none!important}
+:root#places,:root#aboutDialog,:root#placesOrganizer{background:#090b11!important}
+:root :is(#placesToolbar,#placesContent,#placesList,#placesView,#placesView tree,#placesView treechildren,#downloadsListBox,login-list){background:#10141c!important;color:#edf0fb!important}
+:root #placesToolbar{padding:10px!important;border-bottom:1px solid #ffffff17!important}
+:root #trademark,:root #bottomBox .bottom-link:not([href="about:license"]),:root #contributeDesc,:root #communityDesc{display:none!important}
+:root #clientBox,:root #bottomBox{background:#0d1017!important;color:#f5f7ff!important}
+:root.private .logo-and-wordmark .logo{background:none!important;display:none!important}
+:root.private .logo-and-wordmark .wordmark{display:block!important;background:center/contain no-repeat url(chrome://browser/content/astra/astra.svg)!important;width:265px!important;height:52px!important;mask:none!important}
+:root.private :is(.promo,.promo-image-large,private-browsing-mask-intro){display:none!important}
+:root.private .info{border:1px solid #ffffff17!important;background:#151926!important;border-radius:20px!important}
+:root.private .container{max-width:760px;margin:auto}
+}
+@media (prefers-reduced-motion:no-preference){:root :is(button,moz-button,moz-page-nav-button,addon-card){transition:background .18s ease,border-color .18s ease,box-shadow .22s ease}}

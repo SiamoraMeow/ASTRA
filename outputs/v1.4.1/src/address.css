@@ -1,0 +1,17 @@
+:is(:host(#urlbar),#urlbar.urlbar){
+ --urlbar-background-color:var(--deck-bg,#141821)!important;
+ --urlbar-background-color-focus:var(--deck-bg,#141821)!important;
+ --urlbar-background-border-radius:var(--deck-radius,16px)!important;
+ --urlbar-background-border:1px solid var(--deck-edge,#ffffff24)!important;
+ --urlbar-background-border-focused:1px solid color-mix(in srgb,var(--a-accent,#dde4ff) 42%,transparent)!important;
+ --urlbar-background-outline-focused:none!important;
+ --urlbar-input-container-outline-open-focused:1px solid #ffffff36!important;
+ --toolbar-field-border-color-focus:#cedaff66!important;
+ --urlbar-background-box-shadow-open:0 12px 40px #000b!important;
+ font:500 var(--a-font,13px) Manrope,"Segoe UI"!important
+}
+:is(:host(#urlbar),#urlbar.urlbar) .urlbar-background{background-image:linear-gradient(100deg,#ffffff06,#ffffff01);transition:border-color .22s}
+:is(:host(#urlbar),#urlbar.urlbar) .urlbar-input{font:500 var(--a-font,13px) Manrope,"Segoe UI"!important;letter-spacing:.1px}
+:is(:host(#urlbar),#urlbar.urlbar) .urlbar-input-container{padding-inline:7px!important}
+:is(:host(#urlbar),#urlbar.urlbar) .urlbar-searchmode-switcher{border-radius:11px!important}
+

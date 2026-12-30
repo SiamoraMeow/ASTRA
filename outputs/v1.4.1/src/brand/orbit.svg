@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220">
+<defs>
+ <radialGradient id="halo"><stop stop-color="#abbde7" stop-opacity=".26"/><stop offset="1" stop-color="#8998bd" stop-opacity="0"/></radialGradient>
+ <linearGradient id="disk" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#373d4f"/><stop offset=".63" stop-color="#0d111b"/><stop offset="1" stop-color="#1b2232"/></linearGradient>
+ <linearGradient id="edge" x1=".15" y1=".1" x2=".9" y2="1"><stop stop-color="#f8faff"/><stop offset=".52" stop-color="#8b94ae" stop-opacity=".17"/><stop offset="1" stop-color="#afbace"/></linearGradient>
+</defs>
+<circle fill="url(#halo)" cx="120" cy="110" r="110"/>
+<g fill="none" stroke="#a9b5cf" stroke-width=".8" transform="rotate(-25 120 110)">
+<ellipse cx="120" cy="110" rx="119" ry="38" opacity=".54"/><ellipse cx="120" cy="110" rx="96" ry="65" opacity=".24"/>
+<circle cx="23" cy="88" r="3" fill="white"/>
+</g>
+<circle cx="120" cy="110" r="63" stroke="url(#edge)" stroke-width="1.5" fill="url(#disk)"/>
+<path fill="white" transform="translate(82 72) scale(.76)" d="M2 90 46 9Q50 2 54 9L98 90H81L50 30 19 90Z M50 47C52 63 56 67 72 69 56 71 52 76 50 92 48 76 44 71 28 69 44 67 48 63 50 47Z"/>
+<path fill="#f3f6ff" d="M182 16Q183 32 197 33Q183 34 182 50Q181 34 167 33Q181 32 182 16M52 167Q53 176 61 177Q53 178 52 187Q51 178 43 177Q51 176 52 167"/>
+<g fill="#e1e9ff"><circle cx="193" cy="157" r="2"/><circle cx="136" cy="199" r="1.5"/><circle cx="118" cy="24" r="2"/><circle cx="65" cy="47" r="1.5"/></g>
+</svg>

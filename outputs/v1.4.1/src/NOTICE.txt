@@ -1,0 +1,20 @@
+Astra Browser 1.4.1 • Windows x64 • RU
+Independent modified build based on Mozilla Firefox 162.0.2.
+Not affiliated with or endorsed by Mozilla. Firefox and its logos are trademarks
+of the Mozilla Foundation. The upstream trademark notice has been retained.
+Gecko, SpiderMonkey and other native runtime components are from Mozilla's
+signed Windows distribution. Open about:license for upstream copyright and
+third-party notices. Additional notices are included with this application.
+
+The source of the Mozilla components covered by MPL 2.0 is in the accompanying
+src/engine/firefox-162.0.2.source.tar.xz or at
+https://archive.mozilla.org/pub/firefox/releases/162.0.2/source/
+Astra's changes and build instructions accompany this build in src/ and
+README.md. Supply them together with the executable when sharing the build.
+The source changes, application code, launcher and installer are licensed
+under MPL 2.0. See MPL-2.0.txt. Third-party components retain their licenses.
+Manrope by The Manrope Project Authors, SIL OFL 1.1 (Manrope-OFL.txt).
+gifenc 1.0.3 by Matt DesLauriers, MIT (gifenc-LICENSE.md).
+Original wallpaper created using OpenAI imagegen. Brand assets in src/brand.
+Это тестовая сборка. Проверяйте версию Gecko в Astra Control и обновляйте
+сборку вручную. Не полагайтесь на автоматические обновления Firefox.

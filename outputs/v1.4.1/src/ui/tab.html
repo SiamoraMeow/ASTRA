@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src chrome:; style-src chrome: 'unsafe-inline'; img-src chrome: blob:; media-src blob:; font-src chrome:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Новая вкладка</title>
+<link rel="icon" href="chrome://branding/content/icon32.png">
+<link rel="stylesheet" href="chrome://browser/content/astra/tab.css">
+<script defer src="chrome://browser/content/astra/tab.js"></script></head>
+<body>
+<div id="scene"><img id="sky" src="chrome://browser/content/astra/sky.png" alt=""><video id="film" muted loop playsinline hidden></video></div>
+<div id="tint"></div><canvas id="stars"></canvas>
+<header id="clock"><time></time><div id="date"></div></header>
+<main>
+<div id="logo"><img alt="ASTRA" src="chrome://browser/content/astra/astra.svg"><canvas id="dust"></canvas></div>
+<section id="search"><form id="query" autocomplete="off">
+<svg viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.2"/><path d="m16 16 5 5"/></svg>
+<input id="q" type="text" maxlength="2048" spellcheck="false" placeholder="Введите запрос или адрес сайта" aria-label="Astra Search" aria-autocomplete="list">
+<button title="Перейти" class="go"><svg viewBox="0 0 24 24"><path d="M4 12H20m-7-7 7 7-7 7"/></svg></button>
+</form><div id="suggest" hidden></div></section>
+<div id="links"></div></main>
+<button id="theme" title="Astra Themes · Настроить новую вкладку" aria-label="Настроить новую вкладку"><svg viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.2"/><circle cx="15" cy="17" r="2.2"/></svg></button>
+<dialog id="settings">
+<div class="bar"><h2>Astra Themes</h2><button class="close" title="Закрыть">×</button></div>
+<div id="options">
+<h3>Оформление</h3><div id="themes"></div>
+<label>Акцент<input type="color" id="accent"></label>
+<label>Обои<select id="wall"><option value="sky">Звёздная ночь</option><option value="black">Только звёзды</option><option value="custom" disabled>Мой файл</option></select></label>
+<button id="upload">Выбрать фото или видео…</button><input hidden id="file" type="file" accept="image/png,image/jpeg,image/webp,video/webm,video/mp4">
+<div id="sliders"></div>
+<h3>Astra Search</h3>
+<label>Поисковая система<select id="engine"><option>Яндекс</option><option>Google</option><option>DuckDuckGo</option><option>Bing</option></select></label>
+<label>Расположение<select id="placement"><option value="right">Справа</option><option value="center">По центру</option><option value="left">Слева</option></select></label>
+<h3>Видимость</h3><div id="checks"></div>
+<button id="reset">Вернуть оформление по умолчанию</button>
+</div></dialog>
+<dialog id="edit"><div class="bar"><h2>Быстрый доступ</h2><button class="close" title="Закрыть">×</button></div>
+<form id="editor"><label>Название<input id="caption" required maxlength="28"></label><label>Адрес сайта<input id="url" placeholder="https://example.org" required maxlength="2048"></label>
+<div class="actions"><button id="remove" type="button">Удалить</button><button class="primary">Сохранить</button></div></form></dialog>
+<div id="hint" hidden></div>
+</body></html>

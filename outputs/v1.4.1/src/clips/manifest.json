@@ -1,0 +1,43 @@
+{
+  "manifest_version": 2,
+  "permissions": [
+    "clipboardWrite",
+    "downloads"
+  ],
+  "name": "Astra Clips",
+  "version": "1.3.0",
+  "description": "GIF, видео, кадры, скорость и повторы для YouTube.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "clips@astra.local"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "js": [
+        "encoder.js",
+        "clips.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_action": {
+    "default_title": "Astra Clips · YouTube",
+    "default_popup": "popup.html",
+    "default_icon": "clip.svg",
+    "default_area": "navbar"
+  },
+  "icons": {
+    "48": "clip.svg"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": false
+  }
+}

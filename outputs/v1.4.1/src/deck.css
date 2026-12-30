@@ -1,0 +1,169 @@
+/* ASTRA 1.4.1 · desktop browser chrome */
+#main-window[astra-ready]{
+ --deck-bg:color-mix(in srgb,var(--a-bar) 94%,var(--a-accent));
+ --deck-edge:color-mix(in srgb,var(--a-accent) 13%,transparent);
+ --deck-wash:color-mix(in srgb,var(--a-accent) 8%,transparent);
+ --deck-button:color-mix(in srgb,var(--a-accent) 28%,#fff);
+ --deck-radius:calc(var(--a-radius) + 5px);
+ --urlbar-container-height:42px!important;--urlbar-min-height:38px!important;
+ --tab-min-height:35px!important;--tab-block-margin:2px!important;
+ --tab-border-radius:var(--deck-radius)!important;
+ --toolbarbutton-inner-padding:8px!important;--toolbarbutton-outer-padding:1px!important;
+ --toolbarbutton-border-radius:var(--deck-radius)!important
+}
+#main-window[astra-density=small]{--tab-min-height:30px!important}
+#main-window[astra-density=large]{--tab-min-height:40px!important}
+#main-window #navigator-toolbox{background:linear-gradient(115deg,var(--a-bg),var(--a-bar) 48%,var(--a-bg))!important;border-bottom:1px solid var(--deck-edge)!important}
+#main-window #TabsToolbar{background:transparent!important;padding:5px 0 2px 9px!important;align-items:center!important}
+#main-window #nav-bar{padding:2px 13px 9px!important;min-height:51px!important;background:transparent!important;border:0!important}
+#main-window #a-mark{height:32px;width:103px;box-sizing:border-box;overflow:hidden;padding:0 9px;margin:0 4px 0 0;border-radius:12px}
+#main-window #a-mark img{display:block;width:84px;height:16px;max-width:100%;object-fit:contain;filter:drop-shadow(0 0 6px #fff3)}
+#main-window #a-mark:has(img[src$="/mark.svg"]){width:42px}
+#main-window #a-mark img[src$="/mark.svg"]{width:23px;height:23px}
+#main-window[astra-density=small] #a-mark{height:30px}
+#main-window[astra-density=small] #a-workspace{height:29px}
+#main-window #a-workspace{gap:7px;max-width:151px;width:auto;height:31px;border:1px solid var(--deck-edge);border-radius:var(--deck-radius);padding:0 11px;margin:0 10px 0 0;color:var(--a-accent);background:var(--deck-wash);font:600 12px Manrope,"Segoe UI"}
+#a-workspace span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:90px}
+#a-workspace svg{width:16px}
+#a-workspace svg:last-child{width:12px}
+#main-window #a-workspace:hover,#main-window #a-menu:hover{background:color-mix(in srgb,var(--a-accent) 16%,transparent)}
+#main-window #tabbrowser-tabs[orient=horizontal]{border:none!important;padding-inline-start:1px!important;margin-inline:0!important}
+#main-window #tabbrowser-tabs[orient=horizontal] .tabbrowser-tab{padding-inline:3px!important;isolation:isolate}
+#main-window #tabbrowser-tabs[orient=horizontal] .tabbrowser-tab:not([pinned]){max-width:248px!important}
+#main-window #tabbrowser-tabs[orient=horizontal] .tab-background{
+ border:1px solid #ffffff0f!important;outline:0!important;background:var(--deck-wash)!important;border-radius:var(--deck-radius)!important;
+ box-shadow:inset 0 1px #ffffff04!important;transition:background .22s,box-shadow .25s!important
+}
+#main-window #tabbrowser-tabs[orient=horizontal] .tab-background:after{display:none!important}
+#main-window #tabbrowser-tabs[orient=horizontal] .tabbrowser-tab:hover .tab-background{background:color-mix(in srgb,var(--a-accent) 14%,transparent)!important}
+#main-window #tabbrowser-tabs[orient=horizontal] .tabbrowser-tab:is([selected],[visuallyselected]) .tab-background{
+ background:linear-gradient(115deg,var(--deck-button),color-mix(in srgb,var(--a-accent) 70%,#bec8ed))!important;
+ box-shadow:inset 0 1px #ffffff82,0 1px 14px color-mix(in srgb,var(--a-accent) 15%,transparent)!important;border:0!important
+}
+#main-window #tabbrowser-tabs[orient=horizontal] .tabbrowser-tab .tab-content{color:color-mix(in srgb,var(--a-fg) 82%,transparent)!important}
+#main-window #tabbrowser-tabs[orient=horizontal] .tabbrowser-tab:is([selected],[visuallyselected]) .tab-content{color:#0a1020!important;--tab-selected-textcolor:#0a1020!important;--toolbar-color:#0a1020!important;font-weight:650!important}
+#main-window #tabbrowser-tabs[orient=horizontal] .tabbrowser-tab:is([selected],[visuallyselected]) :is(.tab-label,.tab-close-button,.tab-icon-overlay){color:#0a1020!important}
+#main-window #tabbrowser-tabs[orient=horizontal] .tabbrowser-tab:not([pinned]) .tab-content{padding-inline:14px 9px!important}
+#main-window #tabbrowser-tabs .tab-close-button{border-radius:50%!important;padding:4px!important;width:20px!important;height:20px!important;transition:background .16s!important}
+#main-window #tabbrowser-tabs .tab-close-button:hover{background:#828ba950!important}
+#main-window #tabbrowser-tabs .tab-icon-image{border-radius:4px}
+#main-window #TabsToolbar :is(#new-tab-button,#tabs-newtab-button) .toolbarbutton-icon{width:29px!important;height:29px!important;background:var(--deck-wash)!important;border-radius:50%!important;border:1px solid var(--deck-edge)!important;padding:6px!important}
+#main-window #TabsToolbar :is(#new-tab-button,#tabs-newtab-button):hover .toolbarbutton-icon{background:var(--deck-button)!important;color:#090c12!important}
+#main-window #TabsToolbar .titlebar-buttonbox-container{align-self:stretch}
+#main-window #TabsToolbar .titlebar-button{border-radius:10px!important}
+#main-window #nav-bar :is(#back-button,#forward-button,#stop-reload-button,#a-home){height:38px!important;align-self:center;background:var(--deck-wash)!important;margin:0!important;border:1px solid var(--deck-edge)!important;border-inline:0!important;color:var(--a-fg)!important;opacity:1!important;box-sizing:border-box}
+#main-window #nav-bar #back-button{border-radius:var(--deck-radius) 0 0 var(--deck-radius)!important;border-left:1px solid var(--deck-edge)!important;padding-inline-start:4px!important}
+#main-window #nav-bar :is(#forward-button,#stop-reload-button){border-radius:0!important}
+#main-window #nav-bar #a-home,#main-window[astra-hide-home] #nav-bar #stop-reload-button{border-radius:0 var(--deck-radius) var(--deck-radius) 0!important;border-right:1px solid var(--deck-edge)!important;padding-inline-end:5px!important;width:39px}
+#main-window #nav-bar :is(#back-button,#forward-button)[disabled] .toolbarbutton-icon{opacity:.42}
+#main-window #nav-bar #back-button .toolbarbutton-icon{list-style-image:url("chrome://browser/content/astra/prev.svg")!important}
+#main-window #nav-bar #forward-button .toolbarbutton-icon{list-style-image:url("chrome://browser/content/astra/next.svg")!important}
+#main-window #nav-bar #reload-button .toolbarbutton-icon{list-style-image:url("chrome://browser/content/astra/refresh.svg")!important}
+#main-window #nav-bar #a-home:hover{color:var(--a-accent)!important;background:#ffffff20!important}
+#main-window #urlbar-container{margin-inline:13px!important;flex:1 1 auto!important;min-width:132px!important}
+#main-window #urlbar #urlbar-background{border-radius:var(--deck-radius)!important;border:1px solid var(--deck-edge)!important;background:linear-gradient(100deg,#ffffff06,#ffffff02),var(--deck-bg)!important;box-shadow:inset 0 1px #ffffff08!important}
+#main-window #urlbar[focused] #urlbar-background{outline:none!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--a-accent) 22%,transparent),0 0 16px #bccaff0c!important}
+#main-window #urlbar[open] #urlbar-background{background:var(--deck-bg)!important;box-shadow:0 22px 65px #000b!important}
+#main-window #urlbar #urlbar-input{font:500 var(--a-font) Manrope,"Segoe UI"!important;letter-spacing:.08px!important}
+#main-window #urlbar[pageproxystate=invalid]:not([focused]) #urlbar-input::placeholder{color:var(--a-soft)!important;opacity:1!important}
+#main-window :is(#trust-icon-container,#identity-icon-box,#tracking-protection-icon-container){border-radius:12px!important}
+#main-window #urlbar #trust-icon-container{background:var(--deck-wash)!important;padding-inline:8px!important;margin-inline-end:4px!important}
+#main-window #urlbar .urlbarView-row-inner{padding-block:10px!important}
+#main-window #urlbar .urlbarView-row{margin-block:2px!important}
+#main-window :is(#downloads-button,#unified-extensions-button){position:relative;align-self:center!important;align-items:center!important;justify-content:center!important;min-width:35px!important;height:35px!important;border-radius:13px!important}
+/* Keep the original icon visible until a replacement is mounted, including after toolbar customization. */
+#main-window #nav-bar #downloads-button:has(> .astra-button-symbol):not([progress]):not([attention]) #downloads-indicator-anchor,
+#main-window #nav-bar #unified-extensions-button:has(> .astra-button-symbol) .toolbarbutton-icon{opacity:0!important}
+#main-window :is(#widget-overflow,#customization-palette) .astra-button-symbol{display:none!important}
+#main-window #downloads-button:is([progress],[attention])>.astra-button-symbol{display:none}
+#main-window :is(#downloads-button,#unified-extensions-button):is(:hover,[astra-open]){background:var(--deck-wash)!important;color:var(--a-accent)!important}
+.astra-button-symbol{position:absolute;inset:0;margin:auto;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+#main-window #a-menu{gap:7px;align-self:center;width:auto;height:36px;padding:0 14px;margin-inline-start:8px;border-radius:var(--deck-radius);border:1px solid var(--deck-edge);background:var(--deck-wash);color:var(--a-accent);font:650 12px Manrope,"Segoe UI"}
+#main-window #a-menu svg{fill:currentColor;width:17px}
+#main-window #a-library{margin-left:6px}
+#main-window #a-store{margin-left:5px;border-radius:var(--deck-radius)}
+#main-window #sidebar-button:not([checked=true]) .toolbarbutton-icon{opacity:.7}
+#main-window #navigator-toolbox:has(#a-workspace) #sidebar-button{margin-inline-end:6px!important}
+@media(max-width:980px){
+ #main-window #a-workspace span,#main-window #a-menu span{display:none}
+ #main-window #a-mark{width:78px}#main-window #a-mark img{width:65px}
+ #main-window #a-workspace{padding:0 8px}
+ #main-window #a-menu{padding:0 9px}
+ #main-window #urlbar-container{margin-inline:6px!important}
+}
+@media(max-width:740px){
+ #main-window #a-notes,#main-window #a-library,#main-window #a-workspace{display:none!important}
+ #main-window #nav-bar{padding-inline:4px!important}
+ #main-window #a-store{max-width:80px;text-align:center;padding:0;font-size:10px}
+ #main-window #urlbar-container{min-width:70px!important}
+}
+/* Flyouts */
+#main-window #astra-layer:has(.a-tray){background:#00000014}
+#main-window #astra-layer .a-tray{
+ left:auto;right:var(--anchor-x,14px);top:var(--anchor-y,98px);width:min(402px,96vw);padding:18px 14px 13px;
+ max-height:calc(100vh - var(--anchor-y,98px) - 12px);transform-origin:top right;background:linear-gradient(148deg,#ffffff09,transparent 58%),color-mix(in srgb,var(--a-bar) 98%,transparent);
+ border:1px solid #ffffff25;border-radius:calc(var(--a-radius) + 11px);box-shadow:0 26px 72px #0009,inset 0 1px #ffffff17
+}
+#astra-layer .a-tray .a-head>svg{color:var(--a-accent);width:22px;height:22px}
+#astra-layer .a-tray .a-head{padding-inline:6px 0;gap:8px}
+#astra-layer .a-tray .a-head strong{font-size:17px;margin-inline-start:4px}
+#astra-layer .a-tray .a-head button{background:var(--deck-wash);border-radius:50%}
+#astra-layer .a-tray .a-head button svg{width:15px}
+#astra-layer .a-filters,#astra-layer .a-foot,#astra-layer .a-file{display:flex;align-items:center;gap:5px}
+#astra-layer .a-filters{margin:4px 0 12px}
+#astra-layer .a-filters button{padding:7px 12px;border-radius:30px;font-size:12px;color:var(--a-soft);background:var(--deck-wash)}
+#astra-layer .a-filters button.active{background:var(--deck-button);color:#0c1323;font-weight:650}
+#astra-layer .a-count{margin-left:auto;color:var(--a-soft);padding-right:7px}
+#astra-layer .a-results{margin:10px 0;min-height:54px}
+#astra-layer .a-file{position:relative;gap:3px;border-radius:calc(var(--a-radius) + 2px);border:1px solid #ffffff0c;background:#ffffff06;padding:9px 7px;margin:6px 0;overflow:hidden}
+#astra-layer .a-file:hover{background:var(--deck-wash)}
+#astra-layer .a-file-main{flex:1;min-width:0;gap:11px;text-align:left;justify-content:start;padding:2px 5px;background:none}
+#astra-layer .a-file .a-name{flex:1;min-width:0;line-height:1.45}
+#astra-layer .a-file-main strong,#astra-layer .a-file-main small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#astra-layer .a-file-main small{font-size:11.5px;margin-top:3px;color:var(--a-soft)}
+#astra-layer .a-file .a-tile{background:var(--deck-wash);width:37px;height:37px;border:1px solid var(--deck-edge);color:var(--a-accent);border-radius:12px;display:grid;place-items:center;flex:none}
+#astra-layer .a-tile img{width:22px;height:22px}
+#astra-layer .a-mini{width:30px;height:32px;flex:none;color:var(--a-soft)}
+#astra-layer .a-mini.selected{background:var(--deck-wash);color:var(--a-accent)}
+#astra-layer .a-mini svg{width:16px;height:16px}
+#astra-layer .a-meter{height:2px;position:absolute;inset:auto 0 0;background:var(--deck-wash)}
+#astra-layer .a-meter div{background:var(--a-accent);height:100%;transition:width .25s}
+#astra-layer .a-foot{padding-top:12px;border-top:1px solid var(--deck-edge);margin-top:14px;gap:8px}
+#astra-layer .a-foot button{flex:1;font-size:12px;gap:7px;padding:10px 5px;background:var(--deck-wash);min-height:38px}
+#astra-layer .a-foot button:first-child{background:var(--deck-button);color:#0b0f18;font-weight:650}
+#astra-layer .a-foot button:hover{filter:brightness(.88)}
+#astra-layer .a-empty{display:grid;place-items:center;padding:28px 0;color:var(--a-soft)}
+#astra-layer .a-empty svg{width:30px;height:30px;opacity:.7}
+#astra-layer .a-site-report{display:grid;grid-template-columns:1fr auto;gap:6px;align-items:center;padding:15px 16px;border:1px solid var(--deck-edge);border-radius:16px;margin:6px 0 12px;background:var(--deck-wash)}
+#astra-layer .a-site-report strong{font-size:16px;overflow-wrap:anywhere}
+#astra-layer .a-site-report span{font-size:11px;color:var(--a-accent);background:var(--deck-wash);border-radius:22px;padding:5px 10px}
+#astra-layer .a-site-report p{grid-column:1/-1;margin:0;font-size:12px}
+#astra-layer #a-capability{padding:15px 16px;border:1px solid var(--deck-edge);border-radius:15px;background:var(--deck-wash);margin:14px 0}
+#astra-layer #a-capability p{margin:6px 0}
+#astra-layer #a-capability button{background:var(--deck-wash);padding:10px;margin-top:8px;width:100%}
+
+#main-window #nav-bar #urlbar{
+ --urlbar-background-color:var(--deck-bg)!important;--urlbar-background-color-focus:var(--deck-bg)!important;
+ --urlbar-background-border:1px solid var(--deck-edge)!important;--urlbar-background-border-radius:var(--deck-radius)!important;
+ --urlbar-background-border-focused:1px solid color-mix(in srgb,var(--a-accent) 50%,transparent)!important;
+ --toolbar-field-border-color-focus:#cedaff60!important;--urlbar-background-outline-focused:none!important;
+ --urlbar-input-container-outline-open-focused:1px solid #ffffff36!important;--urlbar-height:38px!important
+}
+#main-window #urlbar .urlbar-background{background:var(--deck-bg)!important}
+#main-window #urlbar .urlbar-input{font:500 var(--a-font) Manrope,"Segoe UI"!important}
+#astra-layer .a-tray .a-file-main .a-tile svg,#astra-layer .a-tray .a-file .a-mini svg{color:var(--a-accent);opacity:.84}
+
+#main-window #a-default-offer{
+ position:fixed;right:20px;bottom:22px;z-index:2147483550;display:grid;grid-template-columns:31px minmax(0,1fr);
+ gap:9px 14px;padding:21px;width:min(404px,calc(100vw - 40px));box-sizing:border-box;
+ font:500 13px/1.5 Manrope,"Segoe UI";color:var(--a-fg);background:linear-gradient(145deg,#ffffff0f,transparent 65%),color-mix(in srgb,var(--a-bar) 96%,#10141f);
+ border:1px solid #ffffff27;border-radius:22px;box-shadow:0 12px 50px #0009; -moz-window-dragging:no-drag
+}
+#main-window:not([astra-still]) #a-default-offer{animation:astra-pop .24s var(--a-ease)}
+#a-default-offer img{width:30px;height:30px;margin-top:3px;grid-row:1/3;filter:drop-shadow(0 0 7px #fff4)}
+#a-default-offer strong{font-size:16px;line-height:1.35;max-width:270px}
+#a-default-offer p{margin:0;color:var(--a-soft)}
+#a-default-offer div{grid-column:1/-1;display:flex;justify-content:end;gap:8px;margin-top:7px;flex-wrap:wrap}
+#a-default-offer button{appearance:none;cursor:pointer;border:none;background:var(--deck-wash);color:var(--a-fg);font:600 12px Manrope,"Segoe UI";padding:11px 16px;border-radius:14px}
+#a-default-offer button:last-child{background:var(--deck-button);color:#0a1020}
+#a-default-offer button:hover{box-shadow:0 0 0 2px #ffffff38}

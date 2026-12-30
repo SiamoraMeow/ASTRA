@@ -1,0 +1,6 @@
+@media (prefers-contrast:no-preference) {
+body:not(.certerror):not(.badStsCert) {background-color:#06080d!important;color:#f5f6fa!important}
+body.neterror #errorPageContainer{padding:42px;border-radius:24px;border:1px solid #ffffff20;background:#101318;box-shadow:0 30px 80px #0006}
+body.neterror .title{background-image:url("chrome://branding/content/about-logo.svg")!important}
+body.neterror button.primary{background:white!important;color:black!important;border-radius:20px!important}
+}
