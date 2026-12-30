@@ -1,50 +1,147 @@
-# Astra Browser 1.4.1 для Windows x64
+<div align="center">
 
-## Запуск
+# ✦ ASTRA Browser
 
-Закройте все окна ASTRA, затем запустите `AstraSetup.exe`. Если обнаружена прежняя установка ASTRA, установщик предложит сохранить её рядом в резервной папке. Для запуска из распакованной папки используйте `Astra\Astra.exe` вместе со всем содержимым папки. Оба способа используют профиль `%LOCALAPPDATA%\Astra\Profile`.
+### Your Browser. Your Space. Your Universe.
 
-Это независимая тестовая сборка. Установщик и оболочка ASTRA без цифровой подписи. Обновления выпускаются вручную. Исходные материалы, лицензии и инструкции находятся в `src` и `Astra\NOTICE.txt`.
+![Version](https://img.shields.io/badge/version-1.4.1-black?style=for-the-badge)
+![Platform](https://img.shields.io/badge/platform-Windows_x64-black?style=for-the-badge)
+![Engine](https://img.shields.io/badge/engine-Gecko-black?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MPL_2.0-black?style=for-the-badge)
 
-## Что изменилось в 1.4.1
+A new perspective on browsing.
 
-При первом запуске после обновления ASTRA просит движок заново создать кэш запуска. Браузер записывает подтверждение версии после загрузки интерфейса. Сбрасывать профиль вручную не требуется. Размер логотипа ограничен высотой панели, а штатные иконки скрываются только при наличии замены.
+</div>
 
-## Браузер по умолчанию
+---
 
-Установщик регистрирует Astra Browser в Windows для HTTP, HTTPS, HTM и HTML в учётной записи пользователя. При обычном запуске появится предложение выбрать ASTRA, если она ещё не назначена. Нажмите «Выбрать в Windows» и подтвердите выбор. Кнопка «Не сейчас» закрывает предложение. Позднее выбор доступен через **Ctrl + K → Настройки ASTRA → Браузер по умолчанию**. При запуске из папки регистрация выполняется по нажатию этой кнопки, поэтому оставьте папку на постоянном месте.
+## 🌌 About ASTRA
 
-В зависимости от версии системы откроется страница Astra Browser или общий список приложений. [Как Windows открывает выбор приложения](https://learn.microsoft.com/en-us/windows/apps/develop/launch/launch-default-apps-settings).
+ASTRA is an independent, open-source web browser built on Mozilla's Gecko engine, combining modern functionality with the beauty of the night sky.
 
-## Если сайт не распознаёт браузер
+Inspired by space, minimalism, anime aesthetics, and Liquid Glass design, ASTRA brings a distinctive visual identity to everyday browsing.
 
-Откройте сайт и нажмите **Ctrl + K → Совместимость**. Наверху показаны домен, режим, версия Gecko, общие настройки JavaScript и cookies и доступность локального хранилища. На внутренних страницах часть сведений недоступна. Проверка не читает содержимое cookies или хранилища.
+Smooth transitions, translucent surfaces, animated stars, and deep black tones create an immersive environment for work, entertainment, and exploration.
 
-- **Обычный режим** использует стандартную идентификацию установленного движка. Технический идентификатор Firefox в сетевых запросах и JavaScript нужен для совместимости. Вкладки, панели и название приложения оформлены как ASTRA.
-- Правила ручной имитации из версии 1.3 остаются в профиле и больше не применяются. Для отдельного домена можно выбрать режим заново. Смена User-Agent может вызвать дополнительные проверки. На странице входа используйте обычный режим.
-- Если страница не загружается, можно временно приостановить рекламный фильтр ASTRA для текущего сайта в этой вкладке. Включите его обратно там же или закройте вкладку. Эта команда не меняет блокировку отслеживания и настройки сторонних расширений.
-- Для GitHub проверены открытие формы входа и публичного репозитория без авторизации. Решение о проверке устройства или аккаунта принимает сам сервис. [Рекомендации GitHub](https://docs.github.com/en/get-started/using-github/supported-browsers).
-- В разделе совместимости доступна **проверка видео для Twitch**. При открытии раздела на Twitch тест запускается автоматически. ASTRA пытается декодировать кадр локального файла HEVC 2560 × 1440. На проверенном ПК декодирование не удалось, аппаратное ускорение включено. Проверьте драйвер и [расширения HEVC для Windows](https://apps.microsoft.com/detail/9nmzlz57r3t7?hl=ru-RU), затем перезапустите ASTRA. Приобретение и установка кодеков не выполнялись. Успех теста не гарантирует 1440p на конкретной трансляции. [Справка Twitch](https://help.twitch.tv/s/article/stream-quality?language=ru).
+## ✨ Features
 
-## Интерфейс
+| Feature | Description |
+|---------|-------------|
+| **Astra Space** | Organize your browsing into multiple workspaces. |
+| **Astra Flow** | Enjoy smooth animations and seamless transitions. |
+| **Astra Shield** | Built-in ad blocking and tracking protection. |
+| **Astra Control** | A centralized browser control panel. |
+| **Astra Themes** | Customize your browser's appearance. |
+| **Astra Search** | Search with your preferred search engine. |
+| **Astra Notes** | Capture ideas without leaving your browser. |
+| **Astra Focus** | Minimize distractions and stay productive. |
+| **Astra Boost** | Reduce memory usage by unloading inactive tabs. |
+| **Astra Clips** | YouTube utilities, GIF creation, and media tools. |
 
-Кнопки на панели и команды **Ctrl + J** и **Ctrl + Shift + A** открывают компактные панели загрузок и расширений. Стрелка разворачивает список в Astra Control. Системные запросы разрешений и часть подробных настроек расширений остаются штатными. Дополнительные фоны не включены.
+## 🎨 Design
 
-## Сборка и тестирование
+- Space-inspired visual identity.
+- Liquid Glass interface.
+- Animated starfield and shooting stars.
+- Anime-inspired wallpapers.
+- Custom image and video backgrounds.
+- OLED Black theme.
+- Adjustable transparency and rounded corners.
+- Custom navigation bar and tab design.
+- Smooth interface animations.
+- Automatic dark mode for websites.
 
-Расположение проекта сохраняйте как `outputs/v1.4.1/src` под корнем рабочей папки. Понадобятся Windows x64, PowerShell 7, Python 3.14 с командой py, Windows tar.exe, 7z в PATH или work/7zr.exe, .NET Framework 4 x64 csc.exe, Rust для Windows с линкером и Node.js для тестов. Исходники и установщик Gecko проверяются по SHA-512 из src/engine. Запускайте из корня проекта.
+## 🚀 Additional Features
 
-```powershell
-py -3.14 -B -X utf8 outputs/v1.4.1/src/build.py
-pwsh -NoProfile -File ./outputs/v1.4.1/src/test.ps1
-$env:DECK14='1'
-pwsh -NoProfile -File ./outputs/v1.4.1/src/test.ps1
-Remove-Item Env:DECK14
-$env:WEB14='1'
-pwsh -NoProfile -File ./outputs/v1.4.1/src/test.ps1
-Remove-Item Env:WEB14
-```
+- Discord Rich Presence integration.
+- Firefox bookmark and browsing history import.
+- Gecko-compatible browser extensions.
+- Compatible extension discovery from Chrome Web Store links.
+- Per-site compatibility settings.
+- Split-screen browsing.
+- Custom download and extension panels.
+- Built-in screenshot and GIF creation tools.
+- Memory-saving tab management.
+- Russian-language interface.
 
-Тесты используют отдельные профили в work и локальный сервер на 127.0.0.1, порт 39157. WEB14 также открывает две публичные страницы GitHub. DECK14 проверяет переключение профиля для основного документа, запросов и вложенного фрейма. Для проверки панели и предложения выбора браузера выполните `pwsh -NoProfile -File ./outputs/v1.4.1/src/test-upgrade.ps1`. При наличии тестового кэша 1.3 в work/profile13-release проверка подставляет его копию. Сборка для тестов использует изолированный профиль. Проверка не меняет системный браузер.
+## 🛠️ Technology Stack
 
-В папке screens сохранены снимки панели, предложения и настроек, а также отчёты о двух запусках и работе меню. В deck.json значения false для обычного режима означают, что имитация Chrome выключена. Обработчики ссылок и файлов проверены в памяти, без изменения реестра пользователя. Регистрация в системе выполняется при установке или при явном выборе через настройки.
+| Component | Technology |
+|-----------|------------|
+| Browser Engine | Mozilla Gecko |
+| JavaScript Engine | SpiderMonkey |
+| User Interface | HTML, CSS, JavaScript |
+| Native Components | Rust, C# |
+| Build System | Python |
+| Operating System | Windows x64 |
+
+## 📥 Installation
+
+1. Navigate to the **Releases** section.
+2. Download the latest `AstraSetup.exe`.
+3. Run the installer.
+4. Launch ASTRA and explore your new browsing experience.
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut | Action |
+|----------|--------|
+| Ctrl + K | Astra Control |
+| Ctrl + T | New Tab |
+| Ctrl + J | Downloads |
+| Ctrl + H | Browsing History |
+| Ctrl + B | Bookmarks |
+| Ctrl + Shift + A | Extensions |
+| Ctrl + Shift + P | Private Window |
+| Ctrl + Shift + T | Restore Closed Tab |
+| F11 | Fullscreen |
+
+## 🗺️ Roadmap
+
+- [x] Custom browser interface
+- [x] Animated start page
+- [x] Workspace management
+- [x] Discord Rich Presence
+- [x] Automatic dark mode
+- [x] YouTube GIF creation
+- [x] Custom download manager
+- [x] Browser data import
+- [ ] Extended extension compatibility
+- [ ] Advanced memory optimization
+- [ ] Automatic browser updates
+- [ ] Multilingual interface
+- [ ] Cross-platform support
+
+## ⚠️ Development Status
+
+ASTRA is currently under active development.
+
+Some features are experimental, and compatibility with certain websites and extensions may be limited.
+
+Automatic browser updates are currently disabled. Please check the Releases section regularly for newer builds.
+
+## 🤝 Contributing
+
+Contributions, suggestions, and bug reports are welcome.
+
+Feel free to open an issue or submit a pull request to help improve ASTRA.
+
+## 📄 License
+
+ASTRA is licensed under the Mozilla Public License 2.0 (MPL-2.0).
+
+Third-party components retain their respective licenses.
+
+ASTRA is an independent modification of Mozilla Firefox and is not affiliated with or endorsed by Mozilla.
+
+---
+
+<div align="center">
+
+### ✦ ASTRA ✦
+
+**Beyond the Ordinary.**
+
+Made for those who look beyond the stars.
+
+</div>
